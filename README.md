@@ -130,3 +130,7 @@ Optional: `LLM_BASE_URL` / `LLM_MODEL` (defaults: OpenRouter `meta-llama/llama-3
 Background task: a scheduled loop re-checks all URLs every 30 seconds automatically via FastAPI's `lifespan` startup hook and `asyncio.create_task`.
 
 How `/ask` works: the question is embedded with the same local model, the 20 nearest check records (pgvector cosine distance, filtered to the caller's sites) are retrieved, and they're sent to the LLM together with per-site uptime stats so aggregate questions ("what's my uptime?") don't depend on retrieval alone.
+
+## License
+
+Copyright (c) Swayam Gupta. Source-available and free to use for any purpose. You may change your own copy and send pull requests, but you may not copy the code into another project or use it to build a clone. See [LICENSE](LICENSE) for the full terms.
